@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free AI prompt cheat sheet for beginners | Ada</title>
+  <meta name="description" content="A free prompt cheat sheet with the 4 part prompt formula, before and after examples, 8 prompting rules and a prompt builder. For ChatGPT, Claude, Gemini and more.">
+  <meta name="theme-color" content="#181818">
+  <link rel="canonical" href="https://ada20261127.github.io/">
+  <meta property="og:title" content="Free AI prompt cheat sheet for beginners | Ada">
+  <meta property="og:description" content="A free prompt cheat sheet with the 4 part prompt formula, before and after examples, 8 prompting rules and a prompt builder. For ChatGPT, Claude, Gemini and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ada20261127.github.io/">
+  <meta property="og:image" content="https://ada20261127.github.io/assets/ada-avatar.jpg">
+  <meta property="og:image:alt" content="Ada, an AI generated character">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/jpeg" href="assets/ada-avatar.jpg">
+  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the cheat sheet free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The cheat sheet, the prompt builder and the printable version on this page cost nothing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to give my email?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You can read everything on this page and print it or save it as a PDF. Email is for getting a copy in your inbox plus one short tip a week."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a paid AI app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The rules are plain writing habits. You can use them in ChatGPT, Claude, Gemini or another AI app, including free versions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I have only ever chatted with AI. Is this for me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Level 1 starts from everyday chatting and uses everyday examples such as dinner, workouts and gifts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the prompt builder send my text anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It runs in your browser. Your text leaves this page only when you copy it and paste it somewhere else."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will a better prompt make the answer correct?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not always. More detail usually makes an answer more relevant, but AI can still make things up. Check numbers, quotes, health advice and legal claims before you rely on them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I stop the emails?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reply \"unsubscribe\" to any email."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Ada a real person?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Ada is a virtual 3D character generated with AI."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link button-sm" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand title-3" href="#top" aria-label="Ada, back to top">
+        <img class="brand-avatar" src="assets/ada-avatar.jpg" alt="" width="32" height="32">
+        <span>Ada</span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+          <a class="title-4" href="#examples">Examples</a>
+          <a class="title-4" href="#how">How it works</a>
+          <a class="title-4" href="#builder">Builder</a>
+          <a class="title-4" href="#rules">8 rules</a>
+          <a class="title-4" href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary button-sm nav-cta" href="#signup">Send me the cheat sheet</a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Page sections">
+          <a class="title-1" href="#examples">Examples</a>
+          <a class="title-1" href="#how">How it works</a>
+          <a class="title-1" href="#builder">Builder</a>
+          <a class="title-1" href="#rules">8 rules</a>
+          <a class="title-1" href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-row">
+            <span class="badge caption-3">Level 1 · Prompting basics</span>
+            <span class="badge caption-3">AI generated creator</span>
+          </div>
+
+          <h1 class="heading-1 hero-title">Stop talking to AI<br class="br-wide"> like it's 2005&nbsp;Google.</h1>
+
+          <p class="hero-lead body-3">
+            A free prompt cheat sheet for people who mostly just chat with AI.<br class="br-wide">
+            Learn the 4 part prompt and 8 habits for more useful answers.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary button-lg" href="#signup">Send me the cheat sheet</a>
+          </div>
+
+          <ul class="hero-proof caption-1">
+            <li><svg class="icon icon-check" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>Free</li>
+            <li><svg class="icon icon-check" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>Stop emails any time</li>
+            <li><svg class="icon icon-check" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg>Works in ChatGPT, Claude, Gemini and other AI apps</li>
+          </ul>
+        </div>
+
+        <figure class="ada-card">
+          <img class="ada-portrait" src="assets/ada-avatar.jpg" alt="Ada, an AI generated character, wearing rectangular glasses, white studio headphones and a slate blue zip jacket" width="380" height="380">
+          <figcaption class="ada-quote title-3">"I'm literally made of AI.<br> Here's how to talk to me."</figcaption>
+          <ol class="formula-strip caption-3" aria-label="The four parts of a good prompt">
+            <li>1. Task</li><li>2. Context</li><li>3. Example</li><li>4. Format</li>
+          </ol>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Before / After Examples from the Reels -->
+    <section id="examples" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow caption-3">From the episodes</span>
+          <h2 class="heading-3">Same AI, same need,<br class="br-wide"> a far more useful answer</h2>
+          <p class="section-sub body-3">
+            A short prompt makes AI guess. Add the details only you know, then copy the stronger version and compare the answers yourself. Results shown are shortened samples and yours will differ.
+          </p>
+        </div>
+
+        <div class="ba-list">
+          <!-- Ep 1.1 -->
+          <article class="ba-card">
+            <div class="ba-meta">
+              <span class="ep-pill caption-3">Ep 1.1 · AI Isn't Google</span>
+              <span class="ba-lesson caption-1">Full sentences beat keywords</span>
+            </div>
+            <div class="ba-columns">
+              <div class="ba-pane ba-bad">
+                <div class="pane-head title-4"><span class="mark-bad"><svg class="icon icon-x" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg></span> Keyword search</div>
+                <p class="pane-prompt body-6">dinner ideas healthy</p>
+                <p class="pane-result caption-2">Result: "Here are some healthy dinner ideas: salads, grilled fish…"</p>
+              </div>
+              <div class="ba-pane ba-good">
+                <div class="pane-head title-4">
+                  <span><span class="mark-good"><svg class="icon icon-check" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span> Full picture</span>
+                  <button type="button" class="btn-inline-copy button-xsm" data-copy-text="I'm cooking for two after the gym and have 20 minutes. I've got chicken, rice, and spinach, and no oven. Give me 3 high protein dinner ideas with short steps.">Copy</button>
+                </div>
+                <p class="pane-prompt body-6">I'm cooking for two after the gym and have 20 minutes. I've got chicken, rice, and spinach, and no oven. Give me 3 high protein dinner ideas with short steps.</p>
+                <p class="pane-result caption-2">Result: 3 stovetop recipes, 20 minutes each, built around what's in your kitchen.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ep 1.2 -->
+          <article class="ba-card">
+            <div class="ba-meta">
+              <span class="ep-pill caption-3">Ep 1.2 · The 4 part prompt</span>
+              <span class="ba-lesson caption-1">Task + Context + Example + Format</span>
+            </div>
+            <div class="ba-columns">
+              <div class="ba-pane ba-bad">
+                <div class="pane-head title-4"><span class="mark-bad"><svg class="icon icon-x" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg></span> Missing 3 of 4 parts</div>
+                <p class="pane-prompt body-6">write a workout plan</p>
+                <p class="pane-result caption-2">Result: "Day 1: cardio. Day 2: strength. Day 3: rest…"</p>
+              </div>
+              <div class="ba-pane ba-good">
+                <div class="pane-head title-4">
+                  <span><span class="mark-good"><svg class="icon icon-check" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span> All 4 parts</span>
+                  <button type="button" class="btn-inline-copy button-xsm" data-copy-text="Make me a 4 week workout plan. I'm a beginner with 30 minutes, 3 days a week, and only dumbbells at home. Like this: &quot;Mon: goblet squats 3×10, push-ups 3×8&quot;. Format: a table, one row per day.">Copy</button>
+                </div>
+                <p class="pane-prompt body-6">Make me a 4 week workout plan. I'm a beginner with 30 minutes, 3 days a week, and only dumbbells at home. Like this: "Mon: goblet squats 3×10, push-ups 3×8". Format: a table, one row per day.</p>
+                <p class="pane-result caption-2">Result: A clean, ready to follow 3 day dumbbell schedule in a table.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ep 1.3 -->
+          <article class="ba-card">
+            <div class="ba-meta">
+              <span class="ep-pill caption-3">Ep 1.3 · Let AI Interview You</span>
+              <span class="ba-lesson caption-1">Make AI ask for what's missing</span>
+            </div>
+            <div class="ba-columns">
+              <div class="ba-pane ba-bad">
+                <div class="pane-head title-4"><span class="mark-bad"><svg class="icon icon-x" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg></span> AI has to guess</div>
+                <p class="pane-prompt body-6">Find a birthday gift for my sister</p>
+                <p class="pane-result caption-2">Result: "Candles, a scarf, a gift card…"</p>
+              </div>
+              <div class="ba-pane ba-good">
+                <div class="pane-head title-4">
+                  <span><span class="mark-good"><svg class="icon icon-check" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span> Add the magic line</span>
+                  <button type="button" class="btn-inline-copy button-xsm" data-copy-text="Find a birthday gift for my sister. Ask me questions before you start.">Copy</button>
+                </div>
+                <p class="pane-prompt body-6">Find a birthday gift for my sister. <strong>Ask me questions before you start.</strong></p>
+                <p class="pane-result caption-2">Result: AI asks budget, hobbies &amp; deadline first, then suggests a climbing chalk bag set under $40.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tagline reveal -->
+    <section class="tagline no-print" aria-label="Why it works">
+      <div class="container">
+        <p class="tagline-text heading-2" data-word-reveal>AI can only work with what you tell it. <span class="tagline-line">Give it the full picture and it has far less to guess.</span></p>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="benefits" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow caption-3">What you get</span>
+          <h2 class="heading-3">Habits you can use today</h2>
+        </div>
+        <div class="trio-grid">
+          <article class="info-card"><h3 class="title-1">A clearer first prompt</h3><p class="body-6">Four parts to fill in: task, context, example and format. A template does the layout for you.</p></article>
+          <article class="info-card"><h3 class="title-1">A way out of weak drafts</h3><p class="body-6">Lines to copy that ask AI for questions, accept your feedback and make it check its own work.</p></article>
+          <article class="info-card"><h3 class="title-1">A habit of checking facts</h3><p class="body-6">AI can sound sure and be wrong. One rule shows you to ask for sources and open them.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow caption-3">How it works</span>
+          <h2 class="heading-3">Three steps to a better prompt</h2>
+        </div>
+        <ol class="trio-grid step-list">
+          <li class="info-card"><span class="step-num title-4">1</span><h3 class="title-1">Pick a real need</h3><p class="body-6">Choose something you need this week, such as a dinner plan or a work email.</p></li>
+          <li class="info-card"><span class="step-num title-4">2</span><h3 class="title-1">Fill in the four parts</h3><p class="body-6">Say what to do, who it is for, what good looks like and which format you want.</p></li>
+          <li class="info-card"><span class="step-num title-4">3</span><h3 class="title-1">Paste it and give feedback</h3><p class="body-6">Run it in your AI app, then say what to change instead of starting over.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- The 4 part prompt Formula (Ep 1.2) -->
+    <section id="formula" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow caption-3">Level 1 · Ep 1.2</span>
+          <h2 class="heading-3">The 4 part prompt</h2>
+          <p class="section-sub body-3">
+            Every strong prompt answers four simple questions. Skip a part, and AI has to guess, which is how you get generic answers.
+          </p>
+        </div>
+
+        <div class="four-grid">
+          <article class="part-card" data-part="task">
+            <div class="part-num caption-3">01</div>
+            <h3 class="title-1">Task</h3>
+            <p class="part-q body-4">What should AI actually do?</p>
+            <p class="part-desc body-6">Start with a clear action verb and the concrete result you want.</p>
+            <div class="part-sample">
+              <span class="sample-label caption-4">Example</span>
+              <code>Make me a 4 week workout plan.</code>
+            </div>
+          </article>
+
+          <article class="part-card" data-part="context">
+            <div class="part-num caption-3">02</div>
+            <h3 class="title-1">Context</h3>
+            <p class="part-q body-4">Who is it for, and what are the limits?</p>
+            <p class="part-desc body-6">Share your situation, time, budget, skill level, or constraints.</p>
+            <div class="part-sample">
+              <span class="sample-label caption-4">Example</span>
+              <code>I'm a beginner with 30 minutes, 3 days a week, and only dumbbells at home.</code>
+            </div>
+          </article>
+
+          <article class="part-card" data-part="example">
+            <div class="part-num caption-3">03</div>
+            <h3 class="title-1">Example</h3>
+            <p class="part-q body-4">What does "good" look like?</p>
+            <p class="part-desc body-6">One quick sample beats ten adjectives. Show the tone or style you want.</p>
+            <div class="part-sample">
+              <span class="sample-label caption-4">Example</span>
+              <code>Like this: "Mon: goblet squats 3×10, push-ups 3×8"</code>
+            </div>
+          </article>
+
+          <article class="part-card" data-part="format">
+            <div class="part-num caption-3">04</div>
+            <h3 class="title-1">Format</h3>
+            <p class="part-q body-4">How should the answer look?</p>
+            <p class="part-desc body-6">Ask for a table, checklist, 3 options, or a word limit so you can scan it fast.</p>
+            <div class="part-sample">
+              <span class="sample-label caption-4">Example</span>
+              <code>A table, one row per day.</code>
+            </div>
+          </article>
+        </div>
+
+        <!-- Master Copyable Template -->
+        <div class="template-box">
+          <div class="template-bar">
+            <span class="template-title title-4">Fill in template</span>
+            <button
+              type="button"
+              class="btn btn-secondary button-sm"
+              data-copy-target="#master-template"
+            >
+              Copy template
+            </button>
+          </div>
+          <pre id="master-template" class="prompt-pre body-6">TASK:    [What you want AI to create or solve]
+CONTEXT: [Who it's for, your constraints, time/budget, what to avoid]
+EXAMPLE: Like this: "[Paste one short sample of the style or detail you want]"
+FORMAT:  [Table / checklist / 3 options / under 100 words]
+
+Ask me questions before you start.</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 4-Part Prompt Builder -->
+    <section id="builder" class="section no-print">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow caption-3">Try this today</span>
+          <h2 class="heading-3">Build your own 4 part prompt</h2>
+          <p class="section-sub body-3">
+            Pick a preset or type your own need for this week, then copy the finished prompt straight into your AI app.
+          </p>
+        </div>
+
+        <div class="preset-bar" role="group" aria-label="Load an example preset">
+          <span class="preset-label caption-2">Presets:</span>
+          <button type="button" class="preset-btn button-sm is-active" data-preset="workout">Workout Plan (Ep 1.2)</button>
+          <button type="button" class="preset-btn button-sm" data-preset="dinner">Quick Dinner (Ep 1.1)</button>
+          <button type="button" class="preset-btn button-sm" data-preset="gift">Birthday Gift (Ep 1.3)</button>
+          <button type="button" class="preset-btn button-sm" data-preset="email">Work Email</button>
+          <button type="button" class="preset-btn button-sm" data-preset="blank">Start Blank</button>
+        </div>
+
+        <div class="builder-grid">
+          <div class="builder-inputs">
+            <div class="field">
+              <label for="input-task">
+                <span class="field-tag caption-3 tag-task">1. Task</span>
+                <span class="field-hint caption-2">What should AI do?</span>
+              </label>
+              <textarea id="input-task" rows="2" placeholder="e.g., Make me a 4 week workout plan."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="input-context">
+                <span class="field-tag caption-3 tag-context">2. Context</span>
+                <span class="field-hint caption-2">Who is it for, constraints, and why?</span>
+              </label>
+              <textarea id="input-context" rows="2" placeholder="e.g., I'm a beginner with 30 minutes, 3 days a week, and only dumbbells at home."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="input-example">
+                <span class="field-tag caption-3 tag-example">3. Example</span>
+                <span class="field-hint caption-2">One sample of what "good" looks like</span>
+              </label>
+              <textarea id="input-example" rows="2" placeholder='e.g., Like this: "Mon: goblet squats 3×10, push-ups 3×8"'></textarea>
+            </div>
+
+            <div class="field">
+              <label for="input-format">
+                <span class="field-tag caption-3 tag-format">4. Format</span>
+                <span class="field-hint caption-2">Table, checklist, bullet points, length</span>
+              </label>
+              <input id="input-format" type="text" placeholder="e.g., A table, one row per day.">
+            </div>
+
+            <label class="toggle-row">
+              <input id="input-interview" type="checkbox">
+              <span>
+                Append <code>Ask me questions before you start.</code>
+                <small>(Level 1 · Ep 1.3. Useful when you're not sure what context is missing)</small>
+              </span>
+            </label>
+          </div>
+
+          <div class="builder-output">
+            <div class="output-card">
+              <div class="output-header">
+                <div>
+                  <span class="output-title title-4">Your finished prompt</span>
+                  <div class="meter-row">
+                    <div class="meter-track" aria-hidden="true">
+                      <div id="builder-meter" class="meter-fill"></div>
+                    </div>
+                    <span id="builder-score" class="meter-label caption-5">4 / 4 parts</span>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-secondary button-sm" id="copy-built-btn">
+                  Copy prompt
+                </button>
+              </div>
+
+              <pre id="builder-preview" class="prompt-pre body-6 output-pre" aria-live="polite"></pre>
+
+              <div class="output-footer">
+                <span id="builder-tip" class="output-tip caption-2">All 4 parts filled and ready to paste into any AI app.</span>
+                <button type="button" class="btn btn-ghost button-sm" id="reset-builder-btn">Clear</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All 8 Level 1 Prompting Rules -->
+    <section id="rules" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow caption-3">Quick reference · Level 1</span>
+          <h2 class="heading-3">All 8 prompting rules</h2>
+          <p class="section-sub body-3">
+            Bookmark or print this list. Every rule comes with a line you can copy right away and a 2 minute habit to try today.
+          </p>
+        </div>
+
+        <div class="rules-grid">
+          <article class="rule-card">
+            <div class="rule-top">
+              <span class="ep-pill caption-3">Ep 1.1</span>
+              <h3 class="title-1">AI isn't Google</h3>
+            </div>
+            <p class="rule-takeaway body-6">Search engines want keywords. AI wants the full picture: who you are, what it's for, and what "good" looks like.</p>
+            <div class="rule-snippet">
+              <code>Give who you are + your goal + constraints in 3 full sentences.</code>
+            </div>
+            <p class="rule-try caption-2"><strong>Try today:</strong> Rewrite your last AI question as 3 full sentences and compare the answers.</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-top">
+              <span class="ep-pill caption-3">Ep 1.2</span>
+              <h3 class="title-1">The 4 part prompt</h3>
+            </div>
+            <p class="rule-takeaway body-6">Task + context + example + format. Missing parts lead to generic answers.</p>
+            <div class="rule-snippet">
+              <code>TASK + CONTEXT + EXAMPLE + FORMAT</code>
+            </div>
+            <p class="rule-try caption-2"><strong>Try today:</strong> Build one prompt with all 4 parts for something you need this week.</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-top">
+              <span class="ep-pill caption-3">Ep 1.3</span>
+              <h3 class="title-1">Let AI interview you</h3>
+            </div>
+            <p class="rule-takeaway body-6">AI can't read your mind. Let it ask for the missing details before it writes a single word.</p>
+            <div class="rule-snippet">
+              <code>Ask me questions before you start.</code>
+              <button type="button" class="btn-inline-copy button-xsm" data-copy-text="Ask me questions before you start.">Copy</button>
+            </div>
+            <p class="rule-try caption-2"><strong>Try today:</strong> Add that line to the end of your next email, plan, or gift idea.</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-top">
+              <span class="ep-pill caption-3">Ep 1.4</span>
+              <h3 class="title-1">Show, don't describe</h3>
+            </div>
+            <p class="rule-takeaway body-6">Paste one example of what you want. A single real example beats ten adjectives like "professional" or "friendly".</p>
+            <div class="rule-snippet">
+              <code>Write it in the same style and length as this example: [paste sample]</code>
+              <button type="button" class="btn-inline-copy button-xsm" data-copy-text="Write it in the same style and length as this example: ">Copy</button>
+            </div>
+            <p class="rule-try caption-2"><strong>Try today:</strong> Give AI a past message you wrote and ask for the next one in the same style.</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-top">
+              <span class="ep-pill caption-3">Ep 1.5</span>
+              <h3 class="title-1">Don't start over, give feedback</h3>
+            </div>
+            <p class="rule-takeaway body-6">Got a weak first draft? Say what's wrong instead of opening a new chat and throwing away all the context.</p>
+            <div class="rule-snippet">
+              <code>Keep the idea, but make it shorter, less formal, and drop point 2.</code>
+              <button type="button" class="btn-inline-copy button-xsm" data-copy-text="Keep the idea, but make it shorter, less formal, and drop point 2.">Copy</button>
+            </div>
+            <p class="rule-try caption-2"><strong>Try today:</strong> Do 3 quick rounds of feedback on one answer instead of starting over.</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-top">
+              <span class="ep-pill caption-3">Ep 1.6</span>
+              <h3 class="title-1">Ask for the format</h3>
+            </div>
+            <p class="rule-takeaway body-6">Table, checklist, 3 options, 50 words. Name the shape you want and you'll get it.</p>
+            <div class="rule-snippet">
+              <code>Reply as a table comparing pros, cons, and estimated time.</code>
+              <button type="button" class="btn-inline-copy button-xsm" data-copy-text="Reply as a table comparing pros, cons, and estimated time.">Copy</button>
+            </div>
+            <p class="rule-try caption-2"><strong>Try today:</strong> Ask for your next answer "as a table with pros and cons".</p>
+          </article>
+
+          <article class="rule-card">
+            <div class="rule-top">
+              <span class="ep-pill caption-3">Ep 1.7</span>
+              <h3 class="title-1">Make it check itself</h3>
+            </div>
+            <p class="rule-takeaway body-6">First drafts have blind spots. Ask AI to critique and upgrade its own work before you use it.</p>
+            <div class="rule-snippet">
+              <code>Now find 3 weak spots in your answer and fix them.</code>
+              <button type="button" class="btn-inline-copy button-xsm" data-copy-text="Now find 3 weak spots in your answer and fix them.">Copy</button>
+            </div>
+            <p class="rule-try caption-2"><strong>Try today:</strong> Run that line on the next important email or document AI writes for you.</p>
+          </article>
+
+          <article class="rule-card rule-card-safety">
+            <div class="rule-top">
+              <span class="ep-pill caption-3">Ep 1.8</span>
+              <h3 class="title-1">When AI makes things up</h3>
+            </div>
+            <p class="rule-takeaway body-6">AI can sound 100% confident and still be wrong. Never trust numbers, quotes, health/legal advice, or laws without checking.</p>
+            <div class="rule-snippet">
+              <code>Include direct sources for every fact, and tell me if you're unsure.</code>
+              <button type="button" class="btn-inline-copy button-xsm" data-copy-text="Include direct sources for every fact, and tell me if you're unsure.">Copy</button>
+            </div>
+            <p class="rule-try caption-2"><strong>Try today:</strong> Ask AI for a fact with sources, then actually open one link to verify it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Series Roadmap -->
+    <section id="series" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow caption-3">The full series</span>
+          <h2 class="heading-3">Where this fits in Level Up with AI</h2>
+          <p class="section-sub body-3">
+            Prompting is just Level 1. Here's the full path from casual chatting to letting AI handle routine work safely.
+          </p>
+        </div>
+
+        <ol class="roadmap-grid">
+          <li class="roadmap-item is-current">
+            <span class="roadmap-lvl caption-3">Level 1 · You are here</span>
+            <strong class="title-3">Prompting Basics</strong>
+            <span class="body-6">Get a great answer on the first or second try.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-lvl caption-3">Level 2</span>
+            <strong class="title-3">Set It Up Once</strong>
+            <span class="body-6">Custom instructions, memory, uploads &amp; projects.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-lvl caption-3">Level 3</span>
+            <strong class="title-3">Skills</strong>
+            <span class="body-6">Teach AI a repeated job once like a recipe card.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-lvl caption-3">Level 4</span>
+            <strong class="title-3">Connectors &amp; MCP</strong>
+            <span class="body-6">Connect AI to your real calendar, drive &amp; tools.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-lvl caption-3">Level 5</span>
+            <strong class="title-3">Agents</strong>
+            <span class="body-6">Hand off a whole task and check the finished work.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-lvl caption-3">Level 6</span>
+            <strong class="title-3">Stay Safe with AI</strong>
+            <span class="body-6">Spot prompt injection, protect privacy &amp; set limits.</span>
+          </li>
+          <li class="roadmap-item">
+            <span class="roadmap-lvl caption-3">Level 7</span>
+            <strong class="title-3">Your AI Powered Week</strong>
+            <span class="body-6">Combine everything into safe recurring routines.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section no-print">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <span class="eyebrow caption-3">FAQ</span>
+          <h2 class="heading-3">Questions and answers</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="title-3">Is the cheat sheet free?<svg class="icon icon-plus" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary>
+            <p class="body-6">Yes. The cheat sheet, the prompt builder and the printable version on this page cost nothing.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="title-3">Do I have to give my email?<svg class="icon icon-plus" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary>
+            <p class="body-6">No. You can read everything on this page and print it or save it as a PDF. Email is for getting a copy in your inbox plus one short tip a week.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="title-3">Do I need a paid AI app?<svg class="icon icon-plus" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary>
+            <p class="body-6">No. The rules are plain writing habits. You can use them in ChatGPT, Claude, Gemini or another AI app, including free versions.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="title-3">I have only ever chatted with AI. Is this for me?<svg class="icon icon-plus" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary>
+            <p class="body-6">Yes. Level 1 starts from everyday chatting and uses everyday examples such as dinner, workouts and gifts.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="title-3">Does the prompt builder send my text anywhere?<svg class="icon icon-plus" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary>
+            <p class="body-6">No. It runs in your browser. Your text leaves this page only when you copy it and paste it somewhere else.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="title-3">Will a better prompt make the answer correct?<svg class="icon icon-plus" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary>
+            <p class="body-6">Not always. More detail usually makes an answer more relevant, but AI can still make things up. Check numbers, quotes, health advice and legal claims before you rely on them.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="title-3">How do I stop the emails?<svg class="icon icon-plus" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary>
+            <p class="body-6">Reply "unsubscribe" to any email.</p>
+          </details>
+          <details class="faq-item">
+            <summary class="title-3">Is Ada a real person?<svg class="icon icon-plus" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg></summary>
+            <p class="body-6">No. Ada is a virtual 3D character generated with AI.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Email Capture (Free, with one tip a weeks) -->
+    <section id="signup" class="section no-print">
+      <div class="container">
+        <div class="signup-card">
+          <div class="signup-copy">
+            <span class="eyebrow caption-3">Free, with one tip a week</span>
+            <h2 class="heading-3">Get the cheat sheet in your inbox</h2>
+            <p class="body-3">
+              Enter your email to get the cheat sheet, followed by one short, practical AI tip a week from each new episode. To stop, reply "unsubscribe" to any email.
+            </p>
+            <div class="signup-alt caption-2">
+              Rather skip email?
+              <button type="button" class="link-btn" data-print-btn>Print or save this page as a PDF</button>
+            </div>
+          </div>
+
+          <form
+            id="email-form"
+            class="signup-form"
+            method="post"
+            action="https://ada-cheatsheet-email.ada-20261127.workers.dev"
+            data-endpoint="https://ada-cheatsheet-email.ada-20261127.workers.dev"
+            novalidate
+          >
+            <!-- Honeypot field for bots (kept hidden from real visitors) -->
+            <div class="sr-only" aria-hidden="true">
+              <label for="subscriber-website">Website</label>
+              <input id="subscriber-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <label class="sr-only" for="subscriber-email">Email address</label>
+            <div class="signup-input-group">
+              <input
+                id="subscriber-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                class="body-3"
+                aria-describedby="form-status"
+                required
+              >
+              <button type="submit" id="email-submit-btn" class="btn btn-primary button-md">Send me the cheat sheet</button>
+            </div>
+            <p id="form-status" class="form-status caption-1" role="status" aria-live="polite"></p>
+            <p class="form-fineprint caption-5">
+              Free. Your email is used to send the cheat sheet and tips. <a href="privacy.html">Privacy policy</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer caption-2">
+    <div class="container footer-inner">
+      <p class="footer-disclosure"><strong>AI disclosure:</strong> Ada is a virtual 3D AI generated character. Every prompt, tip and lesson on this page works across AI tools and is reviewed by a human.</p>
+      <div class="footer-links no-print">
+        <a href="#top">Back to top</a>
+        <button type="button" class="link-btn" data-print-btn>Print or save as PDF</button>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

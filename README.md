@@ -4,35 +4,39 @@ Static GitHub Pages site for Ada's **Free Prompt Cheat Sheet** (Level 1 of *Leve
 
 ## What's included
 
-- `index.html` — Single-page static site featuring:
-  - The **4-Part Prompt** formula (Level 1 · Ep 1.2) + copyable master template
-  - An interactive **4-Part Prompt Builder** with presets from Episodes 1.1–1.3 and one-click copy
-  - **Before / After** prompt cards straight from Level 1 scripts
-  - All **8 Level 1 prompting rules** with copyable snippets and "Try today" actions
-  - Email signup card (for the downloadable cheat sheet + weekly tips)
+The site lives in `src/`; paths in this list are relative to it.
+
+- `index.html` — Landing page with one primary action (the email signup):
+  - Hero, **before / after** prompt examples and a word by word tagline section
+  - Benefits, three step "how it works" and the **4 part prompt** formula + copyable template
+  - An interactive **prompt builder** with presets and one click copy
+  - All **8 Level 1 prompting rules**, series roadmap, FAQ (with FAQ schema) and signup form
   - Built-in **Print / Save as PDF** stylesheet (`@media print`)
   - AI-generated character disclosure
-- `styles.css` — Self-contained styling (zero external fonts, scripts, or trackers)
-- `script.js` — Vanilla JS for the prompt builder, copy buttons, print button, and form validation
+- `privacy.html`, `terms.html`, `404.html` — Legal pages and custom "not found" page
+- `styles.css` — Flat dark theme (no external fonts, scripts, or trackers)
+- `script.js` — Vanilla JS for the builder, copy and print buttons, form validation, mobile menu and scroll effects
 - `assets/ada-avatar.jpg` — Copy of Ada's profile portrait
-- `.nojekyll` — Tells GitHub Pages to serve files directly without Jekyll processing
+- `assets/fonts/` — Self-hosted Geist and Geist Mono (SIL Open Font License, see `OFL.txt`). Icons are inline [Phosphor](https://phosphoricons.com) SVGs (MIT)
+
+Outside `src/`, `.github/workflows/pages.yml` deploys the site.
 
 ## Before publishing (one-time setup)
 
-1. **Email signup:** `<form id="email-form">` in `index.html` sends signups to `https://ada-cheatsheet-email.ada-20261127.workers.dev` (both `action` and `data-endpoint`). If the endpoint changes, update both.
-2. **Add your links in the footer** (optional):
-   Add your social links and, if required in your market (e.g. EU/Germany), your privacy policy / imprint links in the footer comment slot in `index.html`.
+1. **Email signup:** `<form id="email-form">` in `src/index.html` sends signups to `https://ada-cheatsheet-email.ada-20261127.workers.dev` (both `action` and `data-endpoint`). If the endpoint changes, update both.
+2. **Review the legal pages:** check `src/privacy.html` and `src/terms.html`. Add an imprint or contact details if your market requires them (e.g. EU/Germany). If what the Worker collects changes, update the privacy policy.
+3. **Add your social links** (optional) to the footer in `src/index.html`.
 
 ## Deploying to GitHub Pages
 
-This folder is the root of the `ada20261127.github.io` repository: push its contents to the `main` branch of that repository, then set **Settings → Pages → Source** to **Deploy from a branch** (`main`, `/ (root)`). The site is served at `https://ada20261127.github.io`.
+Every push to `main` of the `ada20261127.github.io` repository runs `.github/workflows/pages.yml`, which publishes the contents of `src/`. One-time setup: set **Settings → Pages → Source** to **GitHub Actions**. The site is served at `https://ada20261127.github.io`.
 
 ## Preview locally
 
-From this folder:
+From the repository root:
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8000 -d src
 ```
 
 Then open `http://localhost:8000` in your browser.
