@@ -1,6 +1,6 @@
 # Free Prompt Cheat Sheet (GitHub Pages)
 
-Static GitHub Pages site for Ada's **Free Prompt Cheat Sheet** (Level 1 of *Level Up with AI*, from [monetization.md](../ada20261127/monetization.md) and [curriculum.md](../ada20261127/curriculum.md)).
+Static GitHub Pages site for Ada's **Free Prompt Cheat Sheet** (Level 1 of *Level Up with AI*).
 
 ## What's included
 
@@ -19,7 +19,7 @@ Static GitHub Pages site for Ada's **Free Prompt Cheat Sheet** (Level 1 of *Leve
 
 ## Before publishing (one-time setup)
 
-1. **Cloudflare Worker:** `<form id="email-form">` in `index.html` already points to `https://ada-cheatsheet-email.ada-20261127.workers.dev` (both `action` and `data-endpoint`). To deploy or change the Worker, see [../ada20261127.worker/](../ada20261127.worker/README.md) (Cloudflare Workers + Resend, with optional Proton Mail `Reply-To`).
+1. **Email signup:** `<form id="email-form">` in `index.html` sends signups to `https://ada-cheatsheet-email.ada-20261127.workers.dev` (both `action` and `data-endpoint`). If the endpoint changes, update both.
 2. **Add your links in the footer** (optional):
    Add your social links and, if required in your market (e.g. EU/Germany), your privacy policy / imprint links in the footer comment slot in `index.html`.
 
